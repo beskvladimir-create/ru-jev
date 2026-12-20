@@ -31,9 +31,11 @@ Every figure in the paper other than the training trajectory was produced on
 CPU, on one and the same machine.
 
 The thread count matters for the latency table and for nothing else. The figures
-in the paper use every core. An earlier measurement pinned to four threads, which
-is where the 25 ms quoted on the project site comes from, against 18.5 ms here
-for the same two-candidate decision.
+in the paper use every core. An earlier measurement pinned to four threads read
+25 ms for the same two-candidate decision, against 18.5 ms here, and the project
+site quoted that older figure until 20 December 2026. The site now quotes this
+table, so every latency figure on a public surface comes from
+`results/fix18/latency_rujev.json`.
 
 | Item | Value |
 |---|---|
