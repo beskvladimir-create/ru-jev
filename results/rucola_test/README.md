@@ -39,8 +39,8 @@ below are against `test_only_sha256.txt`, and every build's two figures sum to
 | v1.1 | validation | 1,344 | 281 |
 | v1.3 | training | 12,101 | 2,536 |
 | v1.3 | validation | 1,344 | 252 |
-| rebuilt with the current builder | training | 12,101 | 2,493 |
-| rebuilt with the current builder | validation | 1,344 | 295 |
+| rebuilt with the per-task-seeded builder, before the RuCoLA fix (`44826b6`) | training | 12,101 | 2,493 |
+| rebuilt with the per-task-seeded builder, before the RuCoLA fix (`44826b6`) | validation | 1,344 | 295 |
 
 Every affected row in every build carries `неприемлемо` as its right answer, in
 whichever order the two options were shuffled into. The v1.3 rows are counted on
